@@ -73,10 +73,6 @@ rules:
     policy: Ai-TikTok
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module
-    policy: DIRECT
-    disabled: false
-- rule_set:
     match: https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/egern/cn.yaml
     policy: DIRECT
     disabled: false
