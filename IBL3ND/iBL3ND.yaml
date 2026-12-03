@@ -49,53 +49,10 @@ policy_groups:
     hidden: true
 rules:
 - rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list
+    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Ai-Tk.yaml
     policy: Ai-TikTok
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/TikTok.yaml
-    policy: Ai-TikTok
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/OpenAI.yaml
-    policy: Ai-TikTok
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
-    policy: Ai-TikTok
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/AI.yaml
-    policy: Ai-TikTok
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/YUDIDIFEI/Scripts/master/rule/Egern/AI/AI.yaml
-    policy: Ai-TikTok
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/egern/cn.yaml
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Rabbit-Spec/Surge/refs/heads/Master/Rules/China.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    name: ChinaIPs
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaIPs/ChinaIPs.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Rabbit-Spec/Surge/refs/heads/Master/Rules/ChinaCIDR.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    name: ChinaIPv6
-    match: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    name: 域间路由
     match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.list
     policy: DIRECT
     disabled: false
