@@ -44,10 +44,6 @@ dns:
       value: iBL3ND-DNS
       disabled: false
   - proxy_rule_set:
-      match: https://www.naiixi.com/Extra_Crypto.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
       match: https://yfamilys.com/rule/OpenAI.list
       value: iBL3ND-DNS
       disabled: false
