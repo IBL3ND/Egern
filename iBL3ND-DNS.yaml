@@ -28,39 +28,15 @@ dns:
     - https://8.8.8.8/dns-query
   forward:
   - proxy_rule_set:
+      match: https://yfamilys.com/rule/DouYin.list
+      value: DIRECT-DNS
+      disabled: false
+  - proxy_rule_set:
       match: https://yfamilys.com/rule/TikTok.list
       value: iBL3ND-DNS
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Gemini.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/MetaAI.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/Gemini.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/OpenAI.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/rule/openai.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Crypto/Crypto.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/Binance.list
+      match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Ai-Tk.yaml
       value: iBL3ND-DNS
       disabled: false
   - proxy_rule_set:
@@ -92,10 +68,6 @@ dns:
       value: iBL3ND-DNS
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/egern/proxy.yaml
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
       match: https://raw.githubusercontent.com/Rabbit-Spec/Surge/refs/heads/Master/Rules/China.list
       value: DIRECT-DNS
       disabled: false
@@ -107,14 +79,6 @@ dns:
       match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module
       value: DIRECT-DNS
       disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/egern/cn.yaml
-      value: DIRECT-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/DouYin.list
-      value: DIRECT-DNS
-      disabled: false
   - domain_wildcard:
       match: '*'
       value: iBL3ND-DNS
@@ -123,7 +87,7 @@ dns:
   - PROXY-DNS
 policy_groups:
 - select:
-    name: iBL3ND
+    name: PROXY
     policies:
     - 手动选择
     - DIRECT
@@ -337,7 +301,6 @@ policy_groups:
     name: AiTk节点
     policies:
     - 马来节点
-    - 专线节点
     - 澳门节点
     - 韩国节点
     - 美国节点
@@ -345,14 +308,13 @@ policy_groups:
     - 台湾节点
     - 新国节点
     flatten: true
-    filter: ^(?!.*(剩余|流量|套餐|到期|过期|重置|距离|官网|余额|账单|充值|续费|续约|购买|商店|订购|办理|退订|优惠|活动|赠送|积分|公告|通知|维护|失效|更新|防走失|迷路|客服|群)).*$
     icon: https://iili.io/KjKWB5v.png
     hidden: false
 - select:
     name: 手动选择
     policies: []
     flatten: true
-    filter: ^(?!.*(剩余|流量|套餐|到期|过期|重置|距离|官网|余额|账单|充值|续费|续约|购买|商店|订购|办理|退订|优惠|活动|赠送|积分|公告|通知|维护|失效|更新|防走失|迷路|客服|群)).*$
+    filter: ^(?!.*(剩余|流量|套餐|到期)).*$
     block_quic: true
     icon: https://iili.io/KyQjMVp.png
     hidden: false
@@ -1797,7 +1759,7 @@ policy_groups:
 - select:
     name: X
     policies:
-    - iBL3ND
+    - PROXY
     flatten: false
     hidden: true
 - select:
@@ -1809,19 +1771,19 @@ policy_groups:
 - select:
     name: TG
     policies:
-    - iBL3ND
+    - PROXY
     flatten: false
     hidden: true
 - select:
     name: IG
     policies:
-    - iBL3ND
+    - PROXY
     flatten: false
     hidden: true
 - select:
     name: YT
     policies:
-    - iBL3ND
+    - PROXY
     flatten: false
     hidden: true
 - select:
@@ -1840,39 +1802,7 @@ rules:
     policy: TK
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Gemini.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://yfamilys.com/rule/Gemini.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://www.naiixi.com/Extra_Crypto.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://yfamilys.com/rule/OpenAI.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/rule/openai.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Crypto/Crypto.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://yfamilys.com/rule/Binance.list
+    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Ai-Tk.yaml
     policy: Ai
     disabled: false
 - rule_set:
@@ -1893,16 +1823,16 @@ rules:
     disabled: false
 - rule_set:
     match: https://yfamilys.com/rule/Cloudflare.list
-    policy: iBL3ND
+    policy: PROXY
     disabled: false
 - rule_set:
     name: PROXY
     match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module
-    policy: iBL3ND
+    policy: PROXY
     disabled: false
 - rule_set:
     match: https://yfamilys.com/rule/ProxyMedia.list
-    policy: iBL3ND
+    policy: PROXY
     disabled: false
 - rule_set:
     name: DIRECT
@@ -1923,94 +1853,17 @@ rules:
     disabled: false
 - protocol:
     match: stun
-    policy: iBL3ND
+    policy: PROXY
     disabled: false
 - default:
-    policy: iBL3ND
-scriptings:
-- schedule:
-    name: TestFlight监控
-    cron: '* * * * * ?'
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/TestFlight.js
-    env:
-      TF: ky5bRwMY
-    timeout: 120
-    disabled: true
-- generic:
-    name: 机场订阅小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Sub_Widget.JS
-    timeout: 120
-- generic:
-    name: 聚合热搜小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/HSW_Widget.JS
-- generic:
-    name: 万年历小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CN_Cal.JS
-- generic:
-    name: 网络诊断雷达小组件
-    script_url: https://raw.githubusercontent.com/lylywayr/NetWork-Module/refs/heads/main/Egern/%E7%BD%91%E7%BB%9C%E8%AF%8A%E6%96%AD%E9%9B%B7%E8%BE%BE/%E7%BD%91%E7%BB%9C%E8%AF%8A%E6%96%AD%E9%9B%B7%E8%BE%BE.js
-- generic:
-    name: 油价查询小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Oil_Widget.JS
-- generic:
-    name: 虚拟货币小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Crypto_Widget.JS
-- generic:
-    name: 彩票开奖小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Lottery-Widget.JS
-- generic:
-    name: 数据中心小组件
-    script_url: https://raw.githubusercontent.com/magicdan3688/MyProxyScripts/refs/heads/main/ip-dch.js
-- generic:
-    name: 节日倒计时小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Holiday_Countdown.js
-- generic:
-    name: '测试网络下载速度小组件 '
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/NetSpeed_Widget.JS
-- generic:
-    name: 流媒体与AI解锁检测小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Unlock-Detection_Widget.JS
-- generic:
-    name: 联通小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Unicom_Widget.JS
-- generic:
-    name: 汇率看板小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/FX_Rate.JS
-- generic:
-    name: 限免小组件
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/App_Store_Widget.JS
+    policy: PROXY
 mitm:
   ca_p12: egern.p12
   ca_passphrase: egern
-widgets:
-- name: 机场订阅
-  script_name: 机场订阅小组件
-- name: 测试网络下载速度
-  script_name: '测试网络下载速度小组件 '
-- name: 虚拟货币
-  script_name: 虚拟货币小组件
-- name: 油价查询
-  script_name: 油价查询小组件
-  env:
-    region: hainan/haikou
-- name: 流媒体与AI解锁检测
-  script_name: 流媒体与AI解锁检测小组件
-- name: 彩票开奖
-  script_name: 彩票开奖小组件
-- name: 节日倒计时
-  script_name: 节日倒计时小组件
-- name: 万年历
-  script_name: 万年历小组件
-- name: 数据中心
-  script_name: 数据中心小组件
-- name: 汇率组件
-  script_name: 汇率看板小组件
-- name: 限免
-  script_name: 限免小组件
 modules:
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Telegram.yaml
   env:
-    CLIENT: Turrit
+    CLIENT: Telegram
   enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Egern-YouTube.yaml
   compat_arguments:
@@ -2023,6 +1876,22 @@ modules:
     blockStore: 'true'
     nativeDownload: 'true'
   enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/WeatherWdg.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/NetSpeed_Widget.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Sub_Widget.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Crypto_Widget.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Lottery-Widget.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Oil_Widget.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CN_Cal.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Holiday_Countdown.yaml
+  enabled: true
 - name: iTunes-系列解锁合集
   url: http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/iTunes.js/_end_/iTunes.sgmodule?type=qx-rewrite&target=surge-module&del=true&jqEnabled=true
   enabled: true
@@ -2031,7 +1900,7 @@ modules:
   enabled: true
 - url: https://raw.githubusercontent.com/unknowntokyo/surge-list/master/Egern/IP_Check.yaml
   compat_arguments:
-    指定策略组: iBL3ND
+    指定策略组: PROXY
   env:
     SHOW_SPEED_TEST: 开启
     SPEED_TEST_PACKET: 4MB
