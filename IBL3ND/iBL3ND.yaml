@@ -35,7 +35,7 @@ policy_groups:
     - 阿联酋节点
     - 印度尼西亚节点
     flatten: false
-    icon: https://iili.io/ooCOUPa.jpg
+    icon: https://iili.io/ouqEI71.png
     hidden: false
 - select:
     name: Ai-Tk-Crypto
