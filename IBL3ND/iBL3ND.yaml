@@ -10,47 +10,197 @@ proxy_latency_test_url: https://connectivitycheck.gstatic.com/generate_204
 direct_latency_test_url: https://www.qq.com
 udp_latency_test_url: google.com@8.8.8.8
 compat_route: false
-dns:
-  upstreams:
-    iBL3ND-DNS:
-    - https://1.1.1.1/dns-query
-    - https://8.8.8.8/dns-query
-    - https://1.12.12.12/dns-query
-    - https://223.5.5.5/dns-query
-  forward:
-  - domain_wildcard:
-      match: '*'
-      value: iBL3ND-DNS
-      disabled: false
-  proxy_nameservers:
-  - iBL3ND-DNS
+dns: {}
 policy_groups:
 - select:
     name: PROXY
     policies:
-    - 机场订阅
-    flatten: true
-    filter: ^(?!.*(用户|邮箱|剩余|流量|套餐|到期|过期|重置|距离|官网|余额|账单|充值|续费|续约|购买|商店|订购|办理|退订|优惠|活动|赠送|积分|公告|通知|维护|失效|更新|防走失|迷路|客服|群)).*$
-    icon: https://iili.io/KBtLXCx.png
+    - 手动选择
+    - DIRECT
+    - 日本节点
+    - 香港节点
+    - 韩国节点
+    - 新国节点
+    - 台湾节点
+    - 美国节点
+    - 马来节点
+    - 泰国节点
+    - 印度节点
+    - 越南节点
+    - 澳门节点
+    - 菲律宾节点
+    - 柬埔寨节点
+    - 缅甸节点
+    - 老挝节点
+    - 英国节点
+    - 阿联酋节点
+    - 印度尼西亚节点
+    flatten: false
+    icon: https://iili.io/ooCOUPa.jpg
     hidden: false
 - select:
-    name: Ai-TikTok
+    name: Ai-Tk-Crypto
     policies:
-    - 机场订阅
+    - 马来节点
+    - 澳门节点
+    - 韩国节点
+    - 美国节点
+    - 日本节点
+    - 台湾节点
+    - 新国节点
     flatten: true
-    filter: ^(?!.*(剩余|流量|套餐|到期|官网|余额|账单|充值|优惠|活动|办理|订购|赠送|积分|续约|退订|香港)).*$
-    icon: https://iili.io/KSBUGgn.png
+    icon: https://iili.io/KjKWB5v.png
     hidden: false
-- external:
-    name: 机场订阅
-    type: select
-    urls:
-    - 这里添加你的机场订阅链接
+- select:
+    name: 手动选择
+    policies: []
+    flatten: true
+    filter: ^(?!.*(用户|邮箱|剩余|流量|套餐|到期|过期|重置|距离|官网|余额|账单|充值|续费|续约|购买|商店|订购|办理|退订|优惠|活动|赠送|积分|公告|通知|维护|失效|更新|防走失|迷路|客服|群)).*$
+    icon: https://iili.io/KyQjMVp.png
+    hidden: false
+- smart:
+    name: 香港节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇭🇰|Hong Kong|Hong|HK|HKG|香港
+    icon: https://iili.io/FaAI3Bt.png
+    hidden: false
+- smart:
+    name: 新国节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇸🇬|新加坡|Singapore|SG
+    icon: https://iili.io/FaRfFXn.png
+    hidden: false
+- smart:
+    name: 台湾节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇹🇼|台湾|Taiwan|TW|Tai
+    icon: https://iili.io/Kb9Iauj.png
+    hidden: false
+- smart:
+    name: 日本节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇯🇵|日本|Japan|JP
+    icon: https://iili.io/Fa5AnTb.png
+    hidden: false
+- smart:
+    name: 美国节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇺🇸|美国|United States|USA|US|States
+    icon: https://iili.io/FaAug7s.png
+    hidden: false
+- smart:
+    name: 韩国节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇰🇷|韩国|Korea|KR
+    icon: https://iili.io/Fa5Mdn1.png
+    hidden: false
+- smart:
+    name: 马来节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇲🇾|马来西亚|马来|Malaysia|MY|Malay
+    icon: https://iili.io/FaA7mPV.png
+    hidden: true
+- smart:
+    name: 泰国节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇹🇭|泰国|THA|TH
+    icon: https://iili.io/FaA5hmb.png
+    hidden: true
+- smart:
+    name: 印度节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇮🇳|印度|India|IND|IN
+    icon: https://iili.io/FaARol9.png
+    hidden: true
+- smart:
+    name: 越南节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇻🇳|越南|VNM|VN
+    icon: https://iili.io/FaTC2yP.png
+    hidden: true
+- smart:
+    name: 澳门节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇲🇴|澳门|MAC|MO
+    hidden: true
+- smart:
+    name: 菲律宾节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇵🇭|菲律宾|PHL|PH
+    hidden: true
+- smart:
+    name: 柬埔寨节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇰🇭|柬埔寨|KHM|KH
+    icon: https://iili.io/Kq9dVOx.png
+    hidden: true
+- smart:
+    name: 缅甸节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇲🇲|缅甸|MMR|MM
+    hidden: true
+- smart:
+    name: 老挝节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇱🇦|老挝|LAO|LA
+    icon: https://iili.io/KqJLDj1.png
+    hidden: true
+- smart:
+    name: 印度尼西亚节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇮🇩|印度尼西亚|IDN|ID
+    icon: https://iili.io/Kq9rghx.png
+    hidden: true
+- smart:
+    name: 阿联酋节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇦🇪|阿联酋|ARE|AE
+    hidden: true
+- smart:
+    name: 英国节点
+    policies:
+    - 手动选择
+    flatten: true
+    filter: 🇬🇧|英国|GBR|GB|EN
     hidden: true
 rules:
 - rule_set:
     match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Ai-Tk.yaml
-    policy: Ai-TikTok
+    policy: Ai-Tk-Crypto
     disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.list
@@ -69,6 +219,8 @@ modules:
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/NetSpeed_Widget.yaml
   enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CN_Cal.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Crypto_Widget.yaml
   enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Oil_Widget.yaml
   enabled: true
@@ -90,13 +242,21 @@ modules:
   env:
     CLIENT: Telegram
   enabled: true
-- url: https://ddgksf2013.top/module/ScriptHub.Egern.sgmodule
+- url: https://reven.lovebabyforever.workers.dev/reven/iTunes.sgmodule
+  enabled: true
+- url: https://reven.jsforbaby.workers.dev/reven/reven.sgmodule
   enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/surge-loon-to-egern.yaml
+  enabled: true
+- url: https://ddgksf2013.top/module/ScriptHub.Egern.sgmodule
   enabled: true
 - url: https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/Official/%E2%AD%90%EF%B8%8F%20BoxJs.official.sgmodule
   enabled: true
 - url: https://raw.githubusercontent.com/sub-store-org/Sub-Store/refs/heads/master/config/Egern.yaml
+  compat_arguments:
+    cors: https://sub-store-6lz.pages.dev,https://sub.xream.eu.org
   enabled: true
 - url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/refs/heads/main/modules/script-hub.beta.surge.sgmodule
+  enabled: true
+- url: https://raw.githubusercontent.com/weifanglbj/surge-bank-optimized/main/bank.sgmodule
   enabled: true
