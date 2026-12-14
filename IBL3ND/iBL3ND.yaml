@@ -203,6 +203,10 @@ rules:
     policy: Ai-Tk-Crypto
     disabled: false
 - rule_set:
+    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/direct.yaml
+    policy: DIRECT
+    disabled: false
+- rule_set:
     match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.list
     policy: DIRECT
     disabled: false
