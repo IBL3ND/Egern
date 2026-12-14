@@ -10,7 +10,6 @@ proxy_latency_test_url: https://connectivitycheck.gstatic.com/generate_204
 direct_latency_test_url: https://www.qq.com
 udp_latency_test_url: google.com@8.8.8.8
 compat_route: false
-dns: {}
 policy_groups:
 - select:
     name: PROXY
@@ -63,7 +62,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇭🇰|Hong Kong|Hong|HK|HKG|香港
+    filter: (?i)🇭🇰|香港|Hong\s?Kong|(?<![A-Za-z])HK(?![A-Za-z])|(?<![A-Za-z])HKG(?![A-Za-z])
     icon: https://iili.io/FaAI3Bt.png
     hidden: false
 - smart:
@@ -71,7 +70,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇬|新加坡|Singapore|SG
+    filter: (?i)🇸🇬|新加坡|Singapore|(?<![A-Za-z])SG(?![A-Za-z])|(?<![A-Za-z])SGP(?![A-Za-z])
     icon: https://iili.io/FaRfFXn.png
     hidden: false
 - smart:
@@ -79,7 +78,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇼|台湾|Taiwan|TW|Tai
+    filter: (?i)🇹🇼|台湾|Taiwan|(?<![A-Za-z])TW(?![A-Za-z])|(?<![A-Za-z])TWN(?![A-Za-z])
     icon: https://iili.io/Kb9Iauj.png
     hidden: false
 - smart:
@@ -87,7 +86,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇯🇵|日本|Japan|JP
+    filter: (?i)🇯🇵|日本|Japan|(?<![A-Za-z])JP(?![A-Za-z])|(?<![A-Za-z])JPN(?![A-Za-z])
     icon: https://iili.io/Fa5AnTb.png
     hidden: false
 - smart:
@@ -95,7 +94,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇺🇸|美国|United States|USA|US|States
+    filter: (?i)🇺🇸|美国|United States|(?<![A-Za-z])US(?![A-Za-z])|(?<![A-Za-z])USA(?![A-Za-z])
     icon: https://iili.io/FaAug7s.png
     hidden: false
 - smart:
@@ -103,7 +102,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇷|韩国|Korea|KR
+    filter: (?i)🇰🇷|韩国|Korea|(?<![A-Za-z])KR(?![A-Za-z])|(?<![A-Za-z])KOR(?![A-Za-z])
     icon: https://iili.io/Fa5Mdn1.png
     hidden: false
 - smart:
@@ -111,7 +110,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇾|马来西亚|马来|Malaysia|MY|Malay
+    filter: (?i)🇲🇾|马来|Malaysia|(?<![A-Za-z])MY(?![A-Za-z])|(?<![A-Za-z])MYS(?![A-Za-z])
     icon: https://iili.io/FaA7mPV.png
     hidden: true
 - smart:
@@ -119,7 +118,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇭|泰国|THA|TH
+    filter: (?i)🇹🇭|泰国|Thailand|(?<![A-Za-z])TH(?![A-Za-z])|(?<![A-Za-z])THA(?![A-Za-z])
     icon: https://iili.io/FaA5hmb.png
     hidden: true
 - smart:
@@ -127,7 +126,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇳|印度|India|IND|IN
+    filter: (?i)🇮🇳|印度(?!尼西亚)|India|(?<![A-Za-z])IN(?![A-Za-z])|(?<![A-Za-z])IND(?![A-Za-z])
     icon: https://iili.io/FaARol9.png
     hidden: true
 - smart:
@@ -135,7 +134,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇻🇳|越南|VNM|VN
+    filter: (?i)🇻🇳|越南|Vietnam|(?<![A-Za-z])VN(?![A-Za-z])|(?<![A-Za-z])VNM(?![A-Za-z])
     icon: https://iili.io/FaTC2yP.png
     hidden: true
 - smart:
@@ -143,21 +142,21 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇴|澳门|MAC|MO
+    filter: (?i)🇲🇴|澳门|Macau|Macao|(?<![A-Za-z])MO(?![A-Za-z])|(?<![A-Za-z])MAC(?![A-Za-z])
     hidden: true
 - smart:
     name: 菲律宾节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇭|菲律宾|PHL|PH
+    filter: (?i)🇵🇭|菲律宾|Philippines|(?<![A-Za-z])PH(?![A-Za-z])|(?<![A-Za-z])PHL(?![A-Za-z])
     hidden: true
 - smart:
     name: 柬埔寨节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇭|柬埔寨|KHM|KH
+    filter: (?i)🇰🇭|柬埔寨|Cambodia|(?<![A-Za-z])KH(?![A-Za-z])|(?<![A-Za-z])KHM(?![A-Za-z])
     icon: https://iili.io/Kq9dVOx.png
     hidden: true
 - smart:
@@ -165,14 +164,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇲|缅甸|MMR|MM
+    filter: (?i)🇲🇲|缅甸|Myanmar|(?<![A-Za-z])MM(?![A-Za-z])|(?<![A-Za-z])MMR(?![A-Za-z])
     hidden: true
 - smart:
     name: 老挝节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇦|老挝|LAO|LA
+    filter: (?i)🇱🇦|老挝|Laos|(?<![A-Za-z])LA(?![A-Za-z])|(?<![A-Za-z])LAO(?![A-Za-z])
     icon: https://iili.io/KqJLDj1.png
     hidden: true
 - smart:
@@ -180,7 +179,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇩|印度尼西亚|IDN|ID
+    filter: (?i)🇮🇩|印度尼西亚|印尼|Indonesia|(?<![A-Za-z])ID(?![A-Za-z])|(?<![A-Za-z])IDN(?![A-Za-z])
     icon: https://iili.io/Kq9rghx.png
     hidden: true
 - smart:
@@ -188,14 +187,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇪|阿联酋|ARE|AE
+    filter: (?i)🇦🇪|阿联酋|迪拜|Dubai|(?<![A-Za-z])AE(?![A-Za-z])|(?<![A-Za-z])ARE(?![A-Za-z])|(?<![A-Za-z])UAE(?![A-Za-z])
     hidden: true
 - smart:
     name: 英国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇧|英国|GBR|GB|EN
+    filter: (?i)🇬🇧|英国|United Kingdom|Britain|London|(?<![A-Za-z])UK(?![A-Za-z])|(?<![A-Za-z])GB(?![A-Za-z])|(?<![A-Za-z])GBR(?![A-Za-z])
     hidden: true
 rules:
 - rule_set:
