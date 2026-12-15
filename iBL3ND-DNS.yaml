@@ -4,8 +4,8 @@ vif_only: true
 block_quic: true
 close_connections_on_policy_change: true
 hide_vpn_icon: false
-geoip_db_url: https://git.io/GeoLite2-City.mmdb
-asn_db_url: https://git.io/GeoLite2-ASN.mmdb
+geoip_db_url: https://github.com/IBL3ND/rule/releases/download/geoip/GeoLite2-City.mmdb
+asn_db_url: https://github.com/IBL3ND/rule/releases/download/geoip/GeoLite2-ASN.mmdb
 proxy_latency_test_url: http://connectivitycheck.gstatic.com/generate_204
 direct_latency_test_url: http://www.qq.com
 udp_latency_test_url: google.com@8.8.8.8
