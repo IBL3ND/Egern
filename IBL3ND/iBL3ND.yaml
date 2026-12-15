@@ -206,7 +206,7 @@ rules:
     policy: DIRECT
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.list
+    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.yaml
     policy: DIRECT
     disabled: false
 - geoip:
