@@ -1855,6 +1855,11 @@ rules:
     match: stun
     policy: PROXY
     disabled: false
+- geoip:
+    match: CN
+    policy: DIRECT
+    no_resolve: false
+    disabled: false
 - default:
     policy: PROXY
 mitm:
