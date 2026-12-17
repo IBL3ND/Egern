@@ -9,7 +9,7 @@ asn_db_url: https://github.com/IBL3ND/rule/releases/download/geoip/GeoLite2-ASN.
 proxy_latency_test_url: http://connectivitycheck.gstatic.com/generate_204
 direct_latency_test_url: http://www.qq.com
 udp_latency_test_url: google.com@8.8.8.8
-compat_route: true
+compat_route: false
 include_all_networks: false
 include_apns: false
 dns:
