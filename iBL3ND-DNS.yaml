@@ -28,55 +28,11 @@ dns:
     - https://8.8.8.8/dns-query
   forward:
   - proxy_rule_set:
-      match: https://yfamilys.com/rule/DouYin.list
+      match: https://yfamilys.com/rule/AppleDirect.list
       value: DIRECT-DNS
       disabled: false
   - proxy_rule_set:
-      match: https://yfamilys.com/rule/TikTok.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Ai-Tk.yaml
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/Twitter.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/Telegram.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/YouTube.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/Instagram.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/Cloudflare.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://yfamilys.com/rule/ProxyMedia.list
-      value: iBL3ND-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/Rabbit-Spec/Surge/refs/heads/Master/Rules/China.list
-      value: DIRECT-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
-      value: DIRECT-DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module
+      match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/direct.yaml
       value: DIRECT-DNS
       disabled: false
   - domain_wildcard:
