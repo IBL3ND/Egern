@@ -338,7 +338,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: (?i)🇮🇳|印度|India|(?<![A-Za-z])IND(?![A-Za-z])|(?<![A-Za-z])IN(?![A-Za-z])
+    filter: (?i)🇮🇳|印度(?!尼西亚)|India|(?<![A-Za-z])IND(?![A-Za-z])|(?<![A-Za-z])IN(?![A-Za-z])
     icon: https://iili.io/FaARol9.png
     hidden: true
 - smart:
@@ -894,7 +894,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: (?i)🇬🇳|几内亚|(?<![A-Za-z])GIN(?![A-Za-z])|(?<![A-Za-z])GN(?![A-Za-z])
+    filter: (?i)🇬🇳|(?<!赤道)几内亚(?!比绍)|(?<![A-Za-z])GIN(?![A-Za-z])|(?<![A-Za-z])GN(?![A-Za-z])
     hidden: true
 - smart:
     name: 几内亚比绍节点
@@ -1104,7 +1104,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: (?i)🇸🇩|苏丹|(?<![A-Za-z])SDN(?![A-Za-z])|(?<![A-Za-z])SD(?![A-Za-z])
+    filter: (?i)🇸🇩|(?<!南)苏丹|(?<![A-Za-z])SDN(?![A-Za-z])|(?<![A-Za-z])SD(?![A-Za-z])
     hidden: true
 - smart:
     name: 苏里南节点
