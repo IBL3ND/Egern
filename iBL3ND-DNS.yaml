@@ -316,7 +316,7 @@ policy_groups:
     flatten: true
     filter: (?i)🇰🇷|韩国|Korea|(?<![A-Za-z])KR(?![A-Za-z])
     icon: https://iili.io/Fa5Mdn1.png
-    hidden: true
+    hidden: false
 - smart:
     name: 马来节点
     policies:
