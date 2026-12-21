@@ -1763,29 +1763,11 @@ rules:
     policy: PROXY
     disabled: false
 - rule_set:
-    name: PROXY
-    match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module
-    policy: PROXY
-    disabled: false
-- rule_set:
-    match: https://yfamilys.com/rule/ProxyMedia.list
-    policy: PROXY
-    disabled: false
-- rule_set:
-    name: DIRECT
-    match: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module
+    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/direct.yaml
     policy: DIRECT
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/Rabbit-Spec/Surge/refs/heads/Master/Rules/China.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.yaml
+    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.list
     policy: DIRECT
     disabled: false
 - protocol:
