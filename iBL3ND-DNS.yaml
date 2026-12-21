@@ -79,6 +79,7 @@ policy_groups:
     - 马尔代夫节点
     - 伊朗节点
     - 吉尔吉斯斯坦节点
+    - 巴勒斯坦节点
     - 以色列节点
     - 阿联酋节点
     - 沙特阿拉伯节点
@@ -92,11 +93,6 @@ policy_groups:
     - 伊拉克节点
     - 阿富汗节点
     - 也门节点
-    - 马尔代夫节点
-    - 不丹节点
-    - 塔吉克斯坦节点
-    - 土库曼斯坦节点
-    - 吉尔吉斯斯坦节点
     - 东帝汶节点
     - 亚美尼亚节点
     - 阿塞拜疆节点
@@ -224,7 +220,6 @@ policy_groups:
     - 塞内加尔节点
     - 塞舌尔节点
     - 塞拉利昂节点
-    - 新国节点
     - 所罗门群岛节点
     - 索马里节点
     - 南非节点
@@ -270,7 +265,7 @@ policy_groups:
     name: 手动选择
     policies: []
     flatten: true
-    filter: ^(?!.*(剩余|流量|套餐|到期)).*$
+    filter: ^(?!.*(用户|邮箱|剩余|流量|套餐|到期|过期|重置|距离|官网|余额|账单|充值|续费|续约|购买|商店|订购|办理|退订|优惠|活动|赠送|积分|公告|通知|维护|失效|更新|防走失|迷路|客服|群)).*$
     block_quic: true
     icon: https://iili.io/KyQjMVp.png
     hidden: false
@@ -279,7 +274,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇭🇰|Hong Kong|Hong|HK|HKG|香港
+    filter: (?i)🇭🇰|Hong Kong|Hong|(?<![A-Za-z])HK(?![A-Za-z])|(?<![A-Za-z])HKG(?![A-Za-z])|香港
     icon: https://iili.io/FaAI3Bt.png
     hidden: false
 - smart:
@@ -287,7 +282,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇬|新加坡|Singapore|SG
+    filter: (?i)🇸🇬|新加坡|Singapore|(?<![A-Za-z])SG(?![A-Za-z])
     icon: https://iili.io/FaRfFXn.png
     hidden: false
 - smart:
@@ -295,7 +290,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇼|台湾|Taiwan|TW|Tai
+    filter: (?i)🇹🇼|台湾|Taiwan|(?<![A-Za-z])TW(?![A-Za-z])|Tai
     icon: https://iili.io/Kb9Iauj.png
     hidden: false
 - smart:
@@ -303,7 +298,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇯🇵|日本|Japan|JP
+    filter: (?i)🇯🇵|日本|Japan|(?<![A-Za-z])JP(?![A-Za-z])
     icon: https://iili.io/Fa5AnTb.png
     hidden: false
 - smart:
@@ -311,7 +306,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇺🇸|美国|United States|USA|US|States
+    filter: (?i)🇺🇸|美国|United States|(?<![A-Za-z])USA(?![A-Za-z])|(?<![A-Za-z])US(?![A-Za-z])|States
     icon: https://iili.io/FaAug7s.png
     hidden: false
 - smart:
@@ -319,7 +314,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇷|韩国|Korea|KR
+    filter: (?i)🇰🇷|韩国|Korea|(?<![A-Za-z])KR(?![A-Za-z])
     icon: https://iili.io/Fa5Mdn1.png
     hidden: true
 - smart:
@@ -327,7 +322,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇾|马来西亚|马来|Malaysia|MY|Malay
+    filter: (?i)🇲🇾|马来西亚|马来|Malaysia|(?<![A-Za-z])MY(?![A-Za-z])|Malay
     icon: https://iili.io/FaA7mPV.png
     hidden: true
 - smart:
@@ -335,7 +330,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇭|泰国|THA|TH
+    filter: (?i)🇹🇭|泰国|(?<![A-Za-z])THA(?![A-Za-z])|(?<![A-Za-z])TH(?![A-Za-z])
     icon: https://iili.io/FaA5hmb.png
     hidden: true
 - smart:
@@ -343,7 +338,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇳|印度|India|IND|IN
+    filter: (?i)🇮🇳|印度|India|(?<![A-Za-z])IND(?![A-Za-z])|(?<![A-Za-z])IN(?![A-Za-z])
     icon: https://iili.io/FaARol9.png
     hidden: true
 - smart:
@@ -351,7 +346,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇻🇳|越南|VNM|VN
+    filter: (?i)🇻🇳|越南|(?<![A-Za-z])VNM(?![A-Za-z])|(?<![A-Za-z])VN(?![A-Za-z])
     icon: https://iili.io/FaTC2yP.png
     hidden: true
 - smart:
@@ -359,7 +354,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: IEPL|IPLC|BGP
+    filter: (?i)IEPL|IPLC|(?<![A-Za-z])BGP(?![A-Za-z])
     icon: https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/Fast.png
     hidden: true
 - smart:
@@ -367,903 +362,896 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇴|澳门|MAC|MO
+    filter: (?i)🇲🇴|澳门|(?<![A-Za-z])MAC(?![A-Za-z])|(?<![A-Za-z])MO(?![A-Za-z])
     hidden: true
 - smart:
     name: 荷兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇱|荷兰|NLD|NL
+    filter: (?i)🇳🇱|荷兰|(?<![A-Za-z])NLD(?![A-Za-z])|(?<![A-Za-z])NL(?![A-Za-z])
     hidden: true
 - smart:
     name: 阿根廷节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇷|阿根廷|ARG|AR
+    filter: (?i)🇦🇷|阿根廷|(?<![A-Za-z])ARG(?![A-Za-z])|(?<![A-Za-z])AR(?![A-Za-z])
     hidden: true
 - smart:
     name: 阿尔及利亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇩🇿|阿尔及利亚|DZA|DZ
+    filter: (?i)🇩🇿|阿尔及利亚|(?<![A-Za-z])DZA(?![A-Za-z])|(?<![A-Za-z])DZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 安哥拉节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇴|安哥拉|AGO|AO
+    filter: (?i)🇦🇴|安哥拉|(?<![A-Za-z])AGO(?![A-Za-z])|(?<![A-Za-z])AO(?![A-Za-z])
     hidden: true
 - smart:
     name: 安提瓜和巴布达节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇬|安提瓜和巴布达|ATG|AG
+    filter: (?i)🇦🇬|安提瓜和巴布达|(?<![A-Za-z])ATG(?![A-Za-z])|(?<![A-Za-z])AG(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴巴多斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇧|巴巴多斯|BRB|BB
+    filter: (?i)🇧🇧|巴巴多斯|(?<![A-Za-z])BRB(?![A-Za-z])|(?<![A-Za-z])BB(?![A-Za-z])
     hidden: true
 - smart:
     name: 纳米比亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇦|纳米比亚|NAM|NA
+    filter: (?i)🇳🇦|纳米比亚|(?<![A-Za-z])NAM(?![A-Za-z])|(?<![A-Za-z])NA(?![A-Za-z])
     hidden: true
 - smart:
     name: 瑙鲁节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇷|瑙鲁|NRU|NR
+    filter: (?i)🇳🇷|瑙鲁|(?<![A-Za-z])NRU(?![A-Za-z])|(?<![A-Za-z])NR(?![A-Za-z])
     hidden: true
 - smart:
     name: 新西兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇿|新西兰|NZL|NZ
+    filter: (?i)🇳🇿|新西兰|(?<![A-Za-z])NZL(?![A-Za-z])|(?<![A-Za-z])NZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 尼加拉瓜节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇮|尼加拉瓜|NIC|NI
+    filter: (?i)🇳🇮|尼加拉瓜|(?<![A-Za-z])NIC(?![A-Za-z])|(?<![A-Za-z])NI(?![A-Za-z])
     hidden: true
 - smart:
     name: 尼日尔节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇪|尼日尔|NER|NE
+    filter: (?i)🇳🇪|尼日尔|(?<![A-Za-z])NER(?![A-Za-z])|(?<![A-Za-z])NE(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴勒斯坦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇸|巴勒斯坦|Palestine|PSE|PS
+    filter: (?i)🇵🇸|巴勒斯坦|Palestine|(?<![A-Za-z])PSE(?![A-Za-z])|(?<![A-Za-z])PS(?![A-Za-z])
     hidden: true
 - smart:
     name: 尼日利亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇬|尼日利亚|NGA|NG
+    filter: (?i)🇳🇬|尼日利亚|(?<![A-Za-z])NGA(?![A-Za-z])|(?<![A-Za-z])NG(?![A-Za-z])
     hidden: true
 - smart:
     name: 朝鲜节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇵|朝鲜|PRK|KP
+    filter: (?i)🇰🇵|朝鲜|(?<![A-Za-z])PRK(?![A-Za-z])|(?<![A-Za-z])KP(?![A-Za-z])
     hidden: true
 - smart:
     name: 澳大利亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇺|澳大利亚|Australia|AUS|AU
+    filter: (?i)🇦🇺|澳大利亚|Australia|(?<![A-Za-z])AUS(?![A-Za-z])|(?<![A-Za-z])AU(?![A-Za-z])
     hidden: true
 - smart:
     name: 伯利兹节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇿|伯利兹|Belize|BZ
+    filter: (?i)🇧🇿|伯利兹|Belize|(?<![A-Za-z])BLZ(?![A-Za-z])|(?<![A-Za-z])BZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴劳节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇼|巴劳|PLW|PW
+    filter: (?i)🇵🇼|巴劳|(?<![A-Za-z])PLW(?![A-Za-z])|(?<![A-Za-z])PW(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴拿马节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇦|巴拿马|PAN|PA
+    filter: (?i)🇵🇦|巴拿马|(?<![A-Za-z])PAN(?![A-Za-z])|(?<![A-Za-z])PA(?![A-Za-z])
     hidden: true
 - smart:
     name: 秘鲁节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇪|秘鲁|PER|PE
-    hidden: true
-- smart:
-    name: 摩洛哥
-    policies:
-    - 手动选择
-    flatten: true
-    filter: 🇲🇦|摩洛哥|MAR|MA
+    filter: (?i)🇵🇪|秘鲁|(?<![A-Za-z])PER(?![A-Za-z])|(?<![A-Za-z])PE(?![A-Za-z])
     hidden: true
 - smart:
     name: 卢旺达节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇷🇼|卢旺达|RWA|RW
+    filter: (?i)🇷🇼|卢旺达|(?<![A-Za-z])RWA(?![A-Za-z])|(?<![A-Za-z])RW(?![A-Za-z])
     hidden: true
 - smart:
     name: 圣基茨和尼维斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇳|圣基茨和尼维斯|KNA|KN
+    filter: (?i)🇰🇳|圣基茨和尼维斯|(?<![A-Za-z])KNA(?![A-Za-z])|(?<![A-Za-z])KN(?![A-Za-z])
     hidden: true
 - smart:
     name: 圣卢西亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇨|圣卢西亚|LCA|LC
+    filter: (?i)🇱🇨|圣卢西亚|(?<![A-Za-z])LCA(?![A-Za-z])|(?<![A-Za-z])LC(?![A-Za-z])
     hidden: true
 - smart:
     name: 圣文森特和格林纳丁斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇻🇨|圣文森特和格林纳丁斯|VCT|VC
+    filter: (?i)🇻🇨|圣文森特和格林纳丁斯|(?<![A-Za-z])VCT(?![A-Za-z])|(?<![A-Za-z])VC(?![A-Za-z])
     hidden: true
 - smart:
     name: 萨摩亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇼🇸|萨摩亚|WSM|WS
+    filter: (?i)🇼🇸|萨摩亚|(?<![A-Za-z])WSM(?![A-Za-z])|(?<![A-Za-z])WS(?![A-Za-z])
     hidden: true
 - smart:
     name: 圣多美和普林西比节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇹|圣多美和普林西比|STP|ST
+    filter: (?i)🇸🇹|圣多美和普林西比|(?<![A-Za-z])STP(?![A-Za-z])|(?<![A-Za-z])ST(?![A-Za-z])
     hidden: true
 - smart:
     name: 塞内加尔节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇳|塞内加尔|SEN|SN
+    filter: (?i)🇸🇳|塞内加尔|(?<![A-Za-z])SEN(?![A-Za-z])|(?<![A-Za-z])SN(?![A-Za-z])
     hidden: true
 - smart:
     name: 塞舌尔节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇨|塞舌尔|SYC|SC
+    filter: (?i)🇸🇨|塞舌尔|(?<![A-Za-z])SYC(?![A-Za-z])|(?<![A-Za-z])SC(?![A-Za-z])
     hidden: true
 - smart:
     name: 塞拉利昂节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇱|塞拉利昂|SLE|SL
+    filter: (?i)🇸🇱|塞拉利昂|(?<![A-Za-z])SLE(?![A-Za-z])|(?<![A-Za-z])SL(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴布亚新几内亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇬|巴布亚新几内亚|PNG|PG
+    filter: (?i)🇵🇬|巴布亚新几内亚|(?<![A-Za-z])PNG(?![A-Za-z])|(?<![A-Za-z])PG(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴哈马节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇸|巴哈马|BHS|BS
+    filter: (?i)🇧🇸|巴哈马|(?<![A-Za-z])BHS(?![A-Za-z])|(?<![A-Za-z])BS(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴拉圭节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇾|巴拉圭|PRY|PY
+    filter: (?i)🇵🇾|巴拉圭|(?<![A-Za-z])PRY(?![A-Za-z])|(?<![A-Za-z])PY(?![A-Za-z])
     hidden: true
 - smart:
     name: 贝宁节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇯|贝宁|BEN|BJ
+    filter: (?i)🇧🇯|贝宁|(?<![A-Za-z])BEN(?![A-Za-z])|(?<![A-Za-z])BJ(?![A-Za-z])
     hidden: true
 - smart:
     name: 博茨瓦纳节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇼|博茨瓦纳|BWA|BW
+    filter: (?i)🇧🇼|博茨瓦纳|(?<![A-Za-z])BWA(?![A-Za-z])|(?<![A-Za-z])BW(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴西节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇷|巴西|BRA|BR
+    filter: (?i)🇧🇷|巴西|(?<![A-Za-z])BRA(?![A-Za-z])|(?<![A-Za-z])BR(?![A-Za-z])
     hidden: true
 - smart:
     name: 莱索托节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇸|莱索托|LSO|LS
+    filter: (?i)🇱🇸|莱索托|(?<![A-Za-z])LSO(?![A-Za-z])|(?<![A-Za-z])LS(?![A-Za-z])
     hidden: true
 - smart:
     name: 利比里亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇷|利比里亚|LBR|LR
+    filter: (?i)🇱🇷|利比里亚|(?<![A-Za-z])LBR(?![A-Za-z])|(?<![A-Za-z])LR(?![A-Za-z])
     hidden: true
 - smart:
     name: 利比亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇾|利比亚|LBY|LY
+    filter: (?i)🇱🇾|利比亚|(?<![A-Za-z])LBY(?![A-Za-z])|(?<![A-Za-z])LY(?![A-Za-z])
     hidden: true
 - smart:
     name: 马达加斯加节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇬|马达加斯加|MDG|MG
+    filter: (?i)🇲🇬|马达加斯加|(?<![A-Za-z])MDG(?![A-Za-z])|(?<![A-Za-z])MG(?![A-Za-z])
     hidden: true
 - smart:
     name: 马拉维节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇼|马拉维|MWI|MW
+    filter: (?i)🇲🇼|马拉维|(?<![A-Za-z])MWI(?![A-Za-z])|(?<![A-Za-z])MW(?![A-Za-z])
     hidden: true
 - smart:
     name: 马里节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇱|马里|MLI|ML
+    filter: (?i)🇲🇱|马里|(?<![A-Za-z])MLI(?![A-Za-z])|(?<![A-Za-z])ML(?![A-Za-z])
     hidden: true
 - smart:
     name: 毛里塔尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇷|毛里塔尼亚|MRT|MR
+    filter: (?i)🇲🇷|毛里塔尼亚|(?<![A-Za-z])MRT(?![A-Za-z])|(?<![A-Za-z])MR(?![A-Za-z])
     hidden: true
 - smart:
     name: 毛里求斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇺|毛里求斯|MUS|MU
+    filter: (?i)🇲🇺|毛里求斯|(?<![A-Za-z])MUS(?![A-Za-z])|(?<![A-Za-z])MU(?![A-Za-z])
     hidden: true
 - smart:
     name: 墨西哥节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇽|墨西哥|MEX|MX
+    filter: (?i)🇲🇽|墨西哥|(?<![A-Za-z])MEX(?![A-Za-z])|(?<![A-Za-z])MX(?![A-Za-z])
     hidden: true
 - smart:
     name: 密克罗尼西亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇫🇲|密克罗尼西亚|FSM|FM
+    filter: (?i)🇫🇲|密克罗尼西亚|(?<![A-Za-z])FSM(?![A-Za-z])|(?<![A-Za-z])FM(?![A-Za-z])
     hidden: true
 - smart:
     name: 莫桑比克节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇿|莫桑比克|MOZ|MZ
+    filter: (?i)🇲🇿|莫桑比克|(?<![A-Za-z])MOZ(?![A-Za-z])|(?<![A-Za-z])MZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 布基纳法索节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇫|布基纳法索|BFA|BF
+    filter: (?i)🇧🇫|布基纳法索|(?<![A-Za-z])BFA(?![A-Za-z])|(?<![A-Za-z])BF(?![A-Za-z])
     hidden: true
 - smart:
     name: 布隆迪节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇮|布隆迪|BDI|BI
+    filter: (?i)🇧🇮|布隆迪|(?<![A-Za-z])BDI(?![A-Za-z])|(?<![A-Za-z])BI(?![A-Za-z])
     hidden: true
 - smart:
     name: 佛得角节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇻|佛得角|CPV|CV
+    filter: (?i)🇨🇻|佛得角|(?<![A-Za-z])CPV(?![A-Za-z])|(?<![A-Za-z])CV(?![A-Za-z])
     hidden: true
 - smart:
     name: 喀麦隆节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇲|喀麦隆|CMR|CM
+    filter: (?i)🇨🇲|喀麦隆|(?<![A-Za-z])CMR(?![A-Za-z])|(?<![A-Za-z])CM(?![A-Za-z])
     hidden: true
 - smart:
     name: 加拿大节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇦|加拿大|CAN|CA
+    filter: (?i)🇨🇦|加拿大|(?<![A-Za-z])CAN(?![A-Za-z])|(?<![A-Za-z])CA(?![A-Za-z])
     hidden: true
 - smart:
     name: 中央非洲共和国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇫|中央非洲共和国|CAF|CF
+    filter: (?i)🇨🇫|中央非洲共和国|(?<![A-Za-z])CAF(?![A-Za-z])|(?<![A-Za-z])CF(?![A-Za-z])
     hidden: true
 - smart:
     name: 乍得节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇩|乍得|TCD|TD
+    filter: (?i)🇹🇩|乍得|(?<![A-Za-z])TCD(?![A-Za-z])|(?<![A-Za-z])TD(?![A-Za-z])
     hidden: true
 - smart:
     name: 智利节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇱|智利|CHL|CL
+    filter: (?i)🇨🇱|智利|(?<![A-Za-z])CHL(?![A-Za-z])|(?<![A-Za-z])CL(?![A-Za-z])
     hidden: true
 - smart:
     name: 科摩罗节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇲|科摩罗|COM|KM
+    filter: (?i)🇰🇲|科摩罗|(?<![A-Za-z])COM(?![A-Za-z])|(?<![A-Za-z])KM(?![A-Za-z])
     hidden: true
 - smart:
     name: 刚果共和国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇬|刚果共和国|COG|CG
+    filter: (?i)🇨🇬|刚果共和国|(?<![A-Za-z])COG(?![A-Za-z])|(?<![A-Za-z])CG(?![A-Za-z])
     hidden: true
 - smart:
     name: 刚果民主共和国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇩|刚果民主共和国|COD|CD
+    filter: (?i)🇨🇩|刚果民主共和国|(?<![A-Za-z])COD(?![A-Za-z])|(?<![A-Za-z])CD(?![A-Za-z])
     hidden: true
 - smart:
     name: 北马其顿节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇰|北马其顿|MKD|MK
+    filter: (?i)🇲🇰|北马其顿|(?<![A-Za-z])MKD(?![A-Za-z])|(?<![A-Za-z])MK(?![A-Za-z])
     hidden: true
 - smart:
     name: 哥斯达黎加节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇷|哥斯达黎加|CRI|CR
+    filter: (?i)🇨🇷|哥斯达黎加|(?<![A-Za-z])CRI(?![A-Za-z])|(?<![A-Za-z])CR(?![A-Za-z])
     hidden: true
 - smart:
     name: 科特迪瓦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇮|科特迪瓦|CIV|CI
+    filter: (?i)🇨🇮|科特迪瓦|(?<![A-Za-z])CIV(?![A-Za-z])|(?<![A-Za-z])CI(?![A-Za-z])
     hidden: true
 - smart:
     name: 古巴节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇺|古巴|CUB|CU
+    filter: (?i)🇨🇺|古巴|(?<![A-Za-z])CUB(?![A-Za-z])|(?<![A-Za-z])CU(?![A-Za-z])
     hidden: true
 - smart:
     name: 吉布提节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇩🇯|吉布提|DJI|DJ
+    filter: (?i)🇩🇯|吉布提|(?<![A-Za-z])DJI(?![A-Za-z])|(?<![A-Za-z])DJ(?![A-Za-z])
     hidden: true
 - smart:
     name: 多米尼克节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇩🇲|多米尼克|DMA|DM
+    filter: (?i)🇩🇲|多米尼克|(?<![A-Za-z])DMA(?![A-Za-z])|(?<![A-Za-z])DM(?![A-Za-z])
     hidden: true
 - smart:
     name: 多米尼加共和国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇩🇴|多米尼加共和国|DOM|DO
+    filter: (?i)🇩🇴|多米尼加共和国|(?<![A-Za-z])DOM(?![A-Za-z])|(?<![A-Za-z])DO(?![A-Za-z])
     hidden: true
 - smart:
     name: 厄瓜多尔节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇪🇨|厄瓜多尔|ECU|EC
+    filter: (?i)🇪🇨|厄瓜多尔|(?<![A-Za-z])ECU(?![A-Za-z])|(?<![A-Za-z])EC(?![A-Za-z])
     hidden: true
 - smart:
     name: 埃及节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇪🇬|埃及|EGY|EG
+    filter: (?i)🇪🇬|埃及|(?<![A-Za-z])EGY(?![A-Za-z])|(?<![A-Za-z])EG(?![A-Za-z])
     hidden: true
 - smart:
     name: 萨尔瓦多节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇻|萨尔瓦多|SLV|SV
+    filter: (?i)🇸🇻|萨尔瓦多|(?<![A-Za-z])SLV(?![A-Za-z])|(?<![A-Za-z])SV(?![A-Za-z])
     hidden: true
 - smart:
     name: 赤道几内亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇶|赤道几内亚|GNQ|GQ
+    filter: (?i)🇬🇶|赤道几内亚|(?<![A-Za-z])GNQ(?![A-Za-z])|(?<![A-Za-z])GQ(?![A-Za-z])
     hidden: true
 - smart:
     name: 厄立特里亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇪🇷|厄立特里亚|ERI|ER
+    filter: (?i)🇪🇷|厄立特里亚|(?<![A-Za-z])ERI(?![A-Za-z])|(?<![A-Za-z])ER(?![A-Za-z])
     hidden: true
 - smart:
     name: 埃塞俄比亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇪🇹|埃塞俄比亚|ETH|ET
+    filter: (?i)🇪🇹|埃塞俄比亚|(?<![A-Za-z])ETH(?![A-Za-z])|(?<![A-Za-z])ET(?![A-Za-z])
     hidden: true
 - smart:
     name: 斐济节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇫🇯|斐济|FJI|FJ
+    filter: (?i)🇫🇯|斐济|(?<![A-Za-z])FJI(?![A-Za-z])|(?<![A-Za-z])FJ(?![A-Za-z])
     hidden: true
 - smart:
     name: 加蓬节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇦|加蓬|GAB|GA
+    filter: (?i)🇬🇦|加蓬|(?<![A-Za-z])GAB(?![A-Za-z])|(?<![A-Za-z])GA(?![A-Za-z])
     hidden: true
 - smart:
     name: 冈比亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇲|冈比亚|GMB|GM
+    filter: (?i)🇬🇲|冈比亚|(?<![A-Za-z])GMB(?![A-Za-z])|(?<![A-Za-z])GM(?![A-Za-z])
     hidden: true
 - smart:
     name: 加纳节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇭|加纳|GHA|GH
+    filter: (?i)🇬🇭|加纳|(?<![A-Za-z])GHA(?![A-Za-z])|(?<![A-Za-z])GH(?![A-Za-z])
     hidden: true
 - smart:
     name: 格林纳达节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇩|格林纳达|GRD|GD
+    filter: (?i)🇬🇩|格林纳达|(?<![A-Za-z])GRD(?![A-Za-z])|(?<![A-Za-z])GD(?![A-Za-z])
     hidden: true
 - smart:
     name: 危地马拉节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇹|危地马拉|GTM|GT
+    filter: (?i)🇬🇹|危地马拉|(?<![A-Za-z])GTM(?![A-Za-z])|(?<![A-Za-z])GT(?![A-Za-z])
     hidden: true
 - smart:
     name: 几内亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇳|几内亚|GIN|GN
+    filter: (?i)🇬🇳|几内亚|(?<![A-Za-z])GIN(?![A-Za-z])|(?<![A-Za-z])GN(?![A-Za-z])
     hidden: true
 - smart:
     name: 几内亚比绍节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇼|几内亚比绍|GNB|GW
+    filter: (?i)🇬🇼|几内亚比绍|(?<![A-Za-z])GNB(?![A-Za-z])|(?<![A-Za-z])GW(?![A-Za-z])
     hidden: true
 - smart:
     name: 圭亚那节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇾|圭亚那|GUY|GY
+    filter: (?i)🇬🇾|圭亚那|(?<![A-Za-z])GUY(?![A-Za-z])|(?<![A-Za-z])GY(?![A-Za-z])
     hidden: true
 - smart:
     name: 海地节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇭🇹|海地|HTI|HT
+    filter: (?i)🇭🇹|海地|(?<![A-Za-z])HTI(?![A-Za-z])|(?<![A-Za-z])HT(?![A-Za-z])
     hidden: true
 - smart:
     name: 洪都拉斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇭🇳|洪都拉斯|HND|HN
+    filter: (?i)🇭🇳|洪都拉斯|(?<![A-Za-z])HND(?![A-Za-z])|(?<![A-Za-z])HN(?![A-Za-z])
     hidden: true
 - smart:
     name: 牙买加节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇯🇲|牙买加|JAM|JM
+    filter: (?i)🇯🇲|牙买加|(?<![A-Za-z])JAM(?![A-Za-z])|(?<![A-Za-z])JM(?![A-Za-z])
     hidden: true
 - smart:
     name: 肯尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇪|肯尼亚|KEN|KE
+    filter: (?i)🇰🇪|肯尼亚|(?<![A-Za-z])KEN(?![A-Za-z])|(?<![A-Za-z])KE(?![A-Za-z])
     hidden: true
 - smart:
     name: 基里巴斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇮|基里巴斯|KIR|KI
+    filter: (?i)🇰🇮|基里巴斯|(?<![A-Za-z])KIR(?![A-Za-z])|(?<![A-Za-z])KI(?![A-Za-z])
     hidden: true
 - smart:
     name: 科索沃节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇽🇰|科索沃|XKX|XK
+    filter: (?i)🇽🇰|科索沃|(?<![A-Za-z])XKX(?![A-Za-z])|(?<![A-Za-z])XK(?![A-Za-z])
     hidden: true
 - smart:
     name: 挪威节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇴|挪威|NOR|NO
+    filter: (?i)🇳🇴|挪威|(?<![A-Za-z])NOR(?![A-Za-z])|(?<![A-Za-z])NO(?![A-Za-z])
     hidden: true
 - smart:
     name: 波兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇱|波兰|POL|PL
+    filter: (?i)🇵🇱|波兰|(?<![A-Za-z])POL(?![A-Za-z])|(?<![A-Za-z])PL(?![A-Za-z])
     hidden: true
 - smart:
     name: 葡萄牙节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇹|葡萄牙|PRT|PT
+    filter: (?i)🇵🇹|葡萄牙|(?<![A-Za-z])PRT(?![A-Za-z])|(?<![A-Za-z])PT(?![A-Za-z])
     hidden: true
 - smart:
     name: 罗马尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇷🇴|罗马尼亚|ROU|RO
+    filter: (?i)🇷🇴|罗马尼亚|(?<![A-Za-z])ROU(?![A-Za-z])|(?<![A-Za-z])RO(?![A-Za-z])
     hidden: true
 - smart:
     name: 俄罗斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇷🇺|俄罗斯|RUS|RU
+    filter: (?i)🇷🇺|俄罗斯|(?<![A-Za-z])RUS(?![A-Za-z])|(?<![A-Za-z])RU(?![A-Za-z])
     hidden: true
 - smart:
     name: 圣马力诺节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇲|圣马力诺|SMR|SM
+    filter: (?i)🇸🇲|圣马力诺|(?<![A-Za-z])SMR(?![A-Za-z])|(?<![A-Za-z])SM(?![A-Za-z])
     hidden: true
 - smart:
     name: 塞尔维亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇷🇸|塞尔维亚|SRB|RS
+    filter: (?i)🇷🇸|塞尔维亚|(?<![A-Za-z])SRB(?![A-Za-z])|(?<![A-Za-z])RS(?![A-Za-z])
     hidden: true
 - smart:
     name: 斯洛伐克节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇰|斯洛伐克|SVK|SK
+    filter: (?i)🇸🇰|斯洛伐克|(?<![A-Za-z])SVK(?![A-Za-z])|(?<![A-Za-z])SK(?![A-Za-z])
     hidden: true
 - smart:
     name: 斯洛文尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇮|斯洛文尼亚|SVN|SI
+    filter: (?i)🇸🇮|斯洛文尼亚|(?<![A-Za-z])SVN(?![A-Za-z])|(?<![A-Za-z])SI(?![A-Za-z])
     hidden: true
 - smart:
     name: 西班牙节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇪🇸|西班牙|ESP|ES
+    filter: (?i)🇪🇸|西班牙|(?<![A-Za-z])ESP(?![A-Za-z])|(?<![A-Za-z])ES(?![A-Za-z])
     hidden: true
 - smart:
     name: 瑞典节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇪|瑞典|SWE|SE
+    filter: (?i)🇸🇪|瑞典|(?<![A-Za-z])SWE(?![A-Za-z])|(?<![A-Za-z])SE(?![A-Za-z])
     hidden: true
 - smart:
     name: 瑞士节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇭|瑞士|CHE|CH
+    filter: (?i)🇨🇭|瑞士|(?<![A-Za-z])CHE(?![A-Za-z])|(?<![A-Za-z])CH(?![A-Za-z])
     hidden: true
 - smart:
     name: 乌克兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇺🇦|乌克兰|UKR|UA
+    filter: (?i)🇺🇦|乌克兰|(?<![A-Za-z])UKR(?![A-Za-z])|(?<![A-Za-z])UA(?![A-Za-z])
     hidden: true
 - smart:
     name: 英国节点
     policies:
     - 手动选择
     flatten: true
-    filter: ^(?!.*剩余流量).*?(?:🇬🇧|英国|GBR|GB|EN)
+    filter: (?i)^(?!.*剩余流量).*?(?:🇬🇧|英国|(?<![A-Za-z])GBR(?![A-Za-z])|(?<![A-Za-z])GB(?![A-Za-z])|(?<![A-Za-z])UK(?![A-Za-z]))
     hidden: true
 - smart:
     name: 阿尔巴尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇱|阿尔巴尼亚|ALB|AL
+    filter: (?i)🇦🇱|阿尔巴尼亚|(?<![A-Za-z])ALB(?![A-Za-z])|(?<![A-Za-z])AL(?![A-Za-z])
     hidden: true
 - smart:
     name: 安道尔节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇩|安道尔|AND|AD
+    filter: (?i)🇦🇩|安道尔|(?<![A-Za-z])AND(?![A-Za-z])|(?<![A-Za-z])AD(?![A-Za-z])
     hidden: true
 - smart:
     name: 奥地利节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇹|奥地利|AUT|AT
+    filter: (?i)🇦🇹|奥地利|(?<![A-Za-z])AUT(?![A-Za-z])|(?<![A-Za-z])AT(?![A-Za-z])
     hidden: true
 - smart:
     name: 所罗门群岛节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇧|所罗门群岛|SLB|SB
+    filter: (?i)🇸🇧|所罗门群岛|(?<![A-Za-z])SLB(?![A-Za-z])|(?<![A-Za-z])SB(?![A-Za-z])
     hidden: true
 - smart:
     name: 索马里节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇴|索马里|SOM|SO
+    filter: (?i)🇸🇴|索马里|(?<![A-Za-z])SOM(?![A-Za-z])|(?<![A-Za-z])SO(?![A-Za-z])
     hidden: true
 - smart:
     name: 南非节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇿🇦|南非|ZAF|ZA
+    filter: (?i)🇿🇦|南非|(?<![A-Za-z])ZAF(?![A-Za-z])|(?<![A-Za-z])ZA(?![A-Za-z])
     hidden: true
 - smart:
     name: 南苏丹节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇸|南苏丹|SSD|SS
+    filter: (?i)🇸🇸|南苏丹|(?<![A-Za-z])SSD(?![A-Za-z])|(?<![A-Za-z])SS(?![A-Za-z])
     hidden: true
 - smart:
     name: 苏丹节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇩|苏丹|SDN|SD
+    filter: (?i)🇸🇩|苏丹|(?<![A-Za-z])SDN(?![A-Za-z])|(?<![A-Za-z])SD(?![A-Za-z])
     hidden: true
 - smart:
     name: 苏里南节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇷|苏里南|SUR|SR
+    filter: (?i)🇸🇷|苏里南|(?<![A-Za-z])SUR(?![A-Za-z])|(?<![A-Za-z])SR(?![A-Za-z])
     hidden: true
 - smart:
     name: 斯威士兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇿|斯威士兰|SWZ|SZ
+    filter: (?i)🇸🇿|斯威士兰|(?<![A-Za-z])SWZ(?![A-Za-z])|(?<![A-Za-z])SZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 坦桑尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇿|坦桑尼亚|TZA|TZ
+    filter: (?i)🇹🇿|坦桑尼亚|(?<![A-Za-z])TZA(?![A-Za-z])|(?<![A-Za-z])TZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 多哥节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇬|多哥|TGO|TG
+    filter: (?i)🇹🇬|多哥|(?<![A-Za-z])TGO(?![A-Za-z])|(?<![A-Za-z])TG(?![A-Za-z])
     hidden: true
 - smart:
     name: 汤加节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇴|汤加|TON|TO
+    filter: (?i)🇹🇴|汤加|(?<![A-Za-z])TON(?![A-Za-z])|(?<![A-Za-z])TO(?![A-Za-z])
     hidden: true
 - smart:
     name: 特立尼达和多巴哥节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇹|特立尼达和多巴哥|TTO|TT
+    filter: (?i)🇹🇹|特立尼达和多巴哥|(?<![A-Za-z])TTO(?![A-Za-z])|(?<![A-Za-z])TT(?![A-Za-z])
     hidden: true
 - smart:
     name: 突尼斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇳|突尼斯|TUN|TN
+    filter: (?i)🇹🇳|突尼斯|(?<![A-Za-z])TUN(?![A-Za-z])|(?<![A-Za-z])TN(?![A-Za-z])
     hidden: true
 - smart:
     name: 图瓦卢节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇻|图瓦卢|TUV|TV
+    filter: (?i)🇹🇻|图瓦卢|(?<![A-Za-z])TUV(?![A-Za-z])|(?<![A-Za-z])TV(?![A-Za-z])
     hidden: true
 - smart:
     name: 乌干达节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇺🇬|乌干达|UGA|UG
+    filter: (?i)🇺🇬|乌干达|(?<![A-Za-z])UGA(?![A-Za-z])|(?<![A-Za-z])UG(?![A-Za-z])
     hidden: true
 - smart:
     name: 乌拉圭节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇺🇾|乌拉圭|URY|UY
+    filter: (?i)🇺🇾|乌拉圭|(?<![A-Za-z])URY(?![A-Za-z])|(?<![A-Za-z])UY(?![A-Za-z])
     hidden: true
 - smart:
     name: 瓦努阿图节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇻🇺|瓦努阿图|VUT|VU
+    filter: (?i)🇻🇺|瓦努阿图|(?<![A-Za-z])VUT(?![A-Za-z])|(?<![A-Za-z])VU(?![A-Za-z])
     hidden: true
 - smart:
     name: 梵蒂冈城节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇻🇦|梵蒂冈|VAT|VA
+    filter: (?i)🇻🇦|梵蒂冈|(?<![A-Za-z])VAT(?![A-Za-z])|(?<![A-Za-z])VA(?![A-Za-z])
     hidden: true
 - smart:
     name: 委内瑞拉节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇻🇪|委内瑞拉|VEN|VE
+    filter: (?i)🇻🇪|委内瑞拉|(?<![A-Za-z])VEN(?![A-Za-z])|(?<![A-Za-z])VE(?![A-Za-z])
     hidden: true
 - smart:
     name: 赞比亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇿🇲|赞比亚|ZMB|ZM
+    filter: (?i)🇿🇲|赞比亚|(?<![A-Za-z])ZMB(?![A-Za-z])|(?<![A-Za-z])ZM(?![A-Za-z])
     hidden: true
 - smart:
     name: 津巴布韦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇿🇼|津巴布韦|ZWE|ZW
+    filter: (?i)🇿🇼|津巴布韦|(?<![A-Za-z])ZWE(?![A-Za-z])|(?<![A-Za-z])ZW(?![A-Za-z])
     hidden: true
 - smart:
     name: 白俄罗斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇾|白俄罗斯|BLR|BY
+    filter: (?i)🇧🇾|白俄罗斯|(?<![A-Za-z])BLR(?![A-Za-z])|(?<![A-Za-z])BY(?![A-Za-z])
     hidden: true
 - smart:
     name: 比利时节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇪|比利时|BEL|BE
+    filter: (?i)🇧🇪|比利时|(?<![A-Za-z])BEL(?![A-Za-z])|(?<![A-Za-z])BE(?![A-Za-z])
     hidden: true
 - smart:
     name: 波黑节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇦|波黑|波斯尼亚|波斯尼亜|波斯尼亚和黑塞哥维那|BIH|BA
+    filter: (?i)🇧🇦|波黑|波斯尼亚|波斯尼亜|波斯尼亚和黑塞哥维那|(?<![A-Za-z])BIH(?![A-Za-z])|(?<![A-Za-z])BA(?![A-Za-z])
     hidden: true
 - smart:
     name: 保加利亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇬|保加利亚|BGR|BG
+    filter: (?i)🇧🇬|保加利亚|(?<![A-Za-z])BGR(?![A-Za-z])|(?<![A-Za-z])BG(?![A-Za-z])
     hidden: true
 - smart:
     name: 克罗地亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇭🇷|克罗地亚|HRV|HR
+    filter: (?i)🇭🇷|克罗地亚|(?<![A-Za-z])HRV(?![A-Za-z])|(?<![A-Za-z])HR(?![A-Za-z])
     hidden: true
 - smart:
     name: 塞浦路斯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇾|塞浦路斯|CYP|CY
+    filter: (?i)🇨🇾|塞浦路斯|(?<![A-Za-z])CYP(?![A-Za-z])|(?<![A-Za-z])CY(?![A-Za-z])
     icon: https://iili.io/Kq9uM5Q.png
     hidden: true
 - smart:
@@ -1271,147 +1259,147 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇿|捷克|CZE|CZ
+    filter: (?i)🇨🇿|捷克|(?<![A-Za-z])CZE(?![A-Za-z])|(?<![A-Za-z])CZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 丹麦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇩🇰|丹麦|DNK|DK
+    filter: (?i)🇩🇰|丹麦|(?<![A-Za-z])DNK(?![A-Za-z])|(?<![A-Za-z])DK(?![A-Za-z])
     hidden: true
 - smart:
     name: 爱沙尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇪🇪|爱沙尼亚|EST|EE
+    filter: (?i)🇪🇪|爱沙尼亚|(?<![A-Za-z])EST(?![A-Za-z])|(?<![A-Za-z])EE(?![A-Za-z])
     hidden: true
 - smart:
     name: 芬兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇫🇮|芬兰|FIN|FI
+    filter: (?i)🇫🇮|芬兰|(?<![A-Za-z])FIN(?![A-Za-z])|(?<![A-Za-z])FI(?![A-Za-z])
     hidden: true
 - smart:
     name: 法国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇫🇷|法国|FRA|FR
+    filter: (?i)🇫🇷|法国|(?<![A-Za-z])FRA(?![A-Za-z])|(?<![A-Za-z])FR(?![A-Za-z])
     hidden: true
 - smart:
     name: 德国节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇩🇪|德国|DEU|DE
+    filter: (?i)🇩🇪|德国|(?<![A-Za-z])DEU(?![A-Za-z])|(?<![A-Za-z])DE(?![A-Za-z])
     hidden: true
 - smart:
     name: 希腊节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇷|希腊|GRC|GR
+    filter: (?i)🇬🇷|希腊|(?<![A-Za-z])GRC(?![A-Za-z])|(?<![A-Za-z])GR(?![A-Za-z])
     hidden: true
 - smart:
     name: 匈牙利节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇭🇺|匈牙利|HUN|HU
+    filter: (?i)🇭🇺|匈牙利|(?<![A-Za-z])HUN(?![A-Za-z])|(?<![A-Za-z])HU(?![A-Za-z])
     hidden: true
 - smart:
     name: 冰岛节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇸|冰岛|ISL|IS
+    filter: (?i)🇮🇸|冰岛|(?<![A-Za-z])ISL(?![A-Za-z])|(?<![A-Za-z])IS(?![A-Za-z])
     hidden: true
 - smart:
     name: 爱尔兰节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇪|爱尔兰|IRL|IE
+    filter: (?i)🇮🇪|爱尔兰|(?<![A-Za-z])IRL(?![A-Za-z])|(?<![A-Za-z])IE(?![A-Za-z])
     hidden: true
 - smart:
     name: 意大利节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇹|意大利|ITA|IT
+    filter: (?i)🇮🇹|意大利|(?<![A-Za-z])ITA(?![A-Za-z])|(?<![A-Za-z])IT(?![A-Za-z])
     hidden: true
 - smart:
     name: 拉脱维亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇻|拉脱维亚|LVA|LV
+    filter: (?i)🇱🇻|拉脱维亚|(?<![A-Za-z])LVA(?![A-Za-z])|(?<![A-Za-z])LV(?![A-Za-z])
     hidden: true
 - smart:
     name: 列支敦士登节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇮|列支敦士登|LIE|LI
+    filter: (?i)🇱🇮|列支敦士登|(?<![A-Za-z])LIE(?![A-Za-z])|(?<![A-Za-z])LI(?![A-Za-z])
     hidden: true
 - smart:
     name: 立陶宛节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇹|立陶宛|LTU|LT
+    filter: (?i)🇱🇹|立陶宛|(?<![A-Za-z])LTU(?![A-Za-z])|(?<![A-Za-z])LT(?![A-Za-z])
     hidden: true
 - smart:
     name: 卢森堡节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇺|卢森堡|LUX|LU
+    filter: (?i)🇱🇺|卢森堡|(?<![A-Za-z])LUX(?![A-Za-z])|(?<![A-Za-z])LU(?![A-Za-z])
     hidden: true
 - smart:
     name: 马耳他节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇹|马耳他|MLT|MT
+    filter: (?i)🇲🇹|马耳他|(?<![A-Za-z])MLT(?![A-Za-z])|(?<![A-Za-z])MT(?![A-Za-z])
     hidden: true
 - smart:
     name: 摩尔多瓦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇩|摩尔多瓦|MDA|MD
+    filter: (?i)🇲🇩|摩尔多瓦|(?<![A-Za-z])MDA(?![A-Za-z])|(?<![A-Za-z])MD(?![A-Za-z])
     hidden: true
 - smart:
     name: 摩纳哥节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇨|摩纳哥|MCO|MC
+    filter: (?i)🇲🇨|摩纳哥|(?<![A-Za-z])MCO(?![A-Za-z])|(?<![A-Za-z])MC(?![A-Za-z])
     hidden: true
 - smart:
     name: 黑山节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇪|黑山|MNE|ME
+    filter: (?i)🇲🇪|黑山|(?<![A-Za-z])MNE(?![A-Za-z])|(?<![A-Za-z])ME(?![A-Za-z])
     hidden: true
 - smart:
     name: 东帝汶节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇱|东帝汶|TLS|TL
+    filter: (?i)🇹🇱|东帝汶|(?<![A-Za-z])TLS(?![A-Za-z])|(?<![A-Za-z])TL(?![A-Za-z])
     hidden: true
 - smart:
     name: 亚美尼亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇲|亚美尼亚|ARM|AM
+    filter: (?i)🇦🇲|亚美尼亚|(?<![A-Za-z])ARM(?![A-Za-z])|(?<![A-Za-z])AM(?![A-Za-z])
     icon: https://iili.io/KfpSO1n.png
     hidden: true
 - smart:
@@ -1419,7 +1407,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇿|阿塞拜疆|AZE|AZ
+    filter: (?i)🇦🇿|阿塞拜疆|(?<![A-Za-z])AZE(?![A-Za-z])|(?<![A-Za-z])AZ(?![A-Za-z])
     icon: https://iili.io/KfpQF3B.png
     hidden: true
 - smart:
@@ -1427,7 +1415,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇬🇪|格鲁吉亚|GEO|GE
+    filter: (?i)🇬🇪|格鲁吉亚|(?<![A-Za-z])GEO(?![A-Za-z])|(?<![A-Za-z])GE(?![A-Za-z])
     icon: https://iili.io/Kq9G1rN.png
     hidden: true
 - smart:
@@ -1435,7 +1423,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇻|马尔代夫|MDV|MV
+    filter: (?i)🇲🇻|马尔代夫|(?<![A-Za-z])MDV(?![A-Za-z])|(?<![A-Za-z])MV(?![A-Za-z])
     icon: https://iili.io/KqdJbEB.png
     hidden: true
 - smart:
@@ -1443,7 +1431,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇹|不丹|BTN|BT
+    filter: (?i)🇧🇹|不丹|(?<![A-Za-z])BTN(?![A-Za-z])|(?<![A-Za-z])BT(?![A-Za-z])
     icon: https://iili.io/Kfy6Ehv.png
     hidden: true
 - smart:
@@ -1451,21 +1439,21 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇯|塔吉克斯坦|TJK|TJ
+    filter: (?i)🇹🇯|塔吉克斯坦|(?<![A-Za-z])TJK(?![A-Za-z])|(?<![A-Za-z])TJ(?![A-Za-z])
     hidden: true
 - smart:
     name: 土库曼斯坦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇲|土库曼斯坦|TKM|TM
+    filter: (?i)🇹🇲|土库曼斯坦|(?<![A-Za-z])TKM(?![A-Za-z])|(?<![A-Za-z])TM(?![A-Za-z])
     hidden: true
 - smart:
     name: 吉尔吉斯斯坦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇬|吉尔吉斯斯坦|KGZ|KG
+    filter: (?i)🇰🇬|吉尔吉斯斯坦|(?<![A-Za-z])KGZ(?![A-Za-z])|(?<![A-Za-z])KG(?![A-Za-z])
     icon: https://iili.io/KqJg1V4.png
     hidden: true
 - smart:
@@ -1473,14 +1461,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇭|菲律宾|PHL|PH
+    filter: (?i)🇵🇭|菲律宾|(?<![A-Za-z])PHL(?![A-Za-z])|(?<![A-Za-z])PH(?![A-Za-z])
     hidden: true
 - smart:
     name: 印度尼西亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇩|印度尼西亚|IDN|ID
+    filter: (?i)🇮🇩|印度尼西亚|(?<![A-Za-z])IDN(?![A-Za-z])|(?<![A-Za-z])ID(?![A-Za-z])
     icon: https://iili.io/Kq9rghx.png
     hidden: true
 - smart:
@@ -1488,7 +1476,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇭|柬埔寨|KHM|KH
+    filter: (?i)🇰🇭|柬埔寨|(?<![A-Za-z])KHM(?![A-Za-z])|(?<![A-Za-z])KH(?![A-Za-z])
     icon: https://iili.io/Kq9dVOx.png
     hidden: true
 - smart:
@@ -1496,14 +1484,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇲|缅甸|MMR|MM
+    filter: (?i)🇲🇲|缅甸|(?<![A-Za-z])MMR(?![A-Za-z])|(?<![A-Za-z])MM(?![A-Za-z])
     hidden: true
 - smart:
     name: 老挝节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇦|老挝|LAO|LA
+    filter: (?i)🇱🇦|老挝|(?<![A-Za-z])LAO(?![A-Za-z])|(?<![A-Za-z])LA(?![A-Za-z])
     icon: https://iili.io/KqJLDj1.png
     hidden: true
 - smart:
@@ -1511,21 +1499,21 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇳🇵|尼泊尔|NPL|NP
+    filter: (?i)🇳🇵|尼泊尔|(?<![A-Za-z])NPL(?![A-Za-z])|(?<![A-Za-z])NP(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴基斯坦节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇵🇰|巴基斯坦|PAK|PK
+    filter: (?i)🇵🇰|巴基斯坦|(?<![A-Za-z])PAK(?![A-Za-z])|(?<![A-Za-z])PK(?![A-Za-z])
     hidden: true
 - smart:
     name: 孟加拉节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇩|孟加拉|BGD|BD
+    filter: (?i)🇧🇩|孟加拉|(?<![A-Za-z])BGD(?![A-Za-z])|(?<![A-Za-z])BD(?![A-Za-z])
     icon: https://iili.io/KfyvTla.png
     hidden: true
 - smart:
@@ -1533,14 +1521,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇰|斯里兰卡|LKA|LK
+    filter: (?i)🇱🇰|斯里兰卡|(?<![A-Za-z])LKA(?![A-Za-z])|(?<![A-Za-z])LK(?![A-Za-z])
     hidden: true
 - smart:
     name: 蒙古节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇳|蒙古|MNG|MN
+    filter: (?i)🇲🇳|蒙古|(?<![A-Za-z])MNG(?![A-Za-z])|(?<![A-Za-z])MN(?![A-Za-z])
     icon: https://iili.io/Kqdo9Ps.png
     hidden: true
 - smart:
@@ -1548,7 +1536,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇿|哈萨克斯坦|KAZ|KZ
+    filter: (?i)🇰🇿|哈萨克斯坦|(?<![A-Za-z])KAZ(?![A-Za-z])|(?<![A-Za-z])KZ(?![A-Za-z])
     icon: https://iili.io/KqJXxne.png
     hidden: true
 - smart:
@@ -1556,21 +1544,21 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇺🇿|乌兹别克斯坦|UZB|UZ
+    filter: (?i)🇺🇿|乌兹别克斯坦|(?<![A-Za-z])UZB(?![A-Za-z])|(?<![A-Za-z])UZ(?![A-Za-z])
     hidden: true
 - smart:
     name: 土耳其节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇹🇷|土耳其|TUR|TR
+    filter: (?i)🇹🇷|土耳其|(?<![A-Za-z])TUR(?![A-Za-z])|(?<![A-Za-z])TR(?![A-Za-z])
     hidden: true
 - smart:
     name: 伊朗节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇷|伊朗|IRN|IR
+    filter: (?i)🇮🇷|伊朗|(?<![A-Za-z])IRN(?![A-Za-z])|(?<![A-Za-z])IR(?![A-Za-z])
     icon: https://iili.io/KqJqTOX.png
     hidden: true
 - smart:
@@ -1578,7 +1566,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇱|以色列|ISR|IL
+    filter: (?i)🇮🇱|以色列|(?<![A-Za-z])ISR(?![A-Za-z])|(?<![A-Za-z])IL(?![A-Za-z])
     icon: https://iili.io/KqJ57LB.png
     hidden: true
 - smart:
@@ -1586,28 +1574,28 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇪|阿联酋|ARE|AE
+    filter: (?i)🇦🇪|阿联酋|(?<![A-Za-z])ARE(?![A-Za-z])|(?<![A-Za-z])AE(?![A-Za-z])
     hidden: true
 - smart:
     name: 沙特阿拉伯节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇦|沙特阿拉伯|SAU|SA
+    filter: (?i)🇸🇦|沙特阿拉伯|(?<![A-Za-z])SAU(?![A-Za-z])|(?<![A-Za-z])SA(?![A-Za-z])
     hidden: true
 - smart:
     name: 卡塔尔节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇶🇦|卡塔尔|QAT|QA
+    filter: (?i)🇶🇦|卡塔尔|(?<![A-Za-z])QAT(?![A-Za-z])|(?<![A-Za-z])QA(?![A-Za-z])
     hidden: true
 - smart:
     name: 科威特节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇰🇼|科威特|KWT|KW
+    filter: (?i)🇰🇼|科威特|(?<![A-Za-z])KWT(?![A-Za-z])|(?<![A-Za-z])KW(?![A-Za-z])
     icon: https://iili.io/KqJeUle.png
     hidden: true
 - smart:
@@ -1615,14 +1603,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇴🇲|阿曼|OMN|OM
+    filter: (?i)🇴🇲|阿曼|(?<![A-Za-z])OMN(?![A-Za-z])|(?<![A-Za-z])OM(?![A-Za-z])
     hidden: true
 - smart:
     name: 巴林节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇭|巴林|BHR|BH
+    filter: (?i)🇧🇭|巴林|(?<![A-Za-z])BHR(?![A-Za-z])|(?<![A-Za-z])BH(?![A-Za-z])
     icon: https://iili.io/KfyMikF.png
     hidden: true
 - smart:
@@ -1630,7 +1618,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇯🇴|约旦|JOR|JO
+    filter: (?i)🇯🇴|约旦|(?<![A-Za-z])JOR(?![A-Za-z])|(?<![A-Za-z])JO(?![A-Za-z])
     icon: https://iili.io/KqJ0pja.png
     hidden: true
 - smart:
@@ -1638,7 +1626,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇱🇧|黎巴嫩|LBN|LB
+    filter: (?i)🇱🇧|黎巴嫩|(?<![A-Za-z])LBN(?![A-Za-z])|(?<![A-Za-z])LB(?![A-Za-z])
     icon: https://iili.io/KqJbEs1.png
     hidden: true
 - smart:
@@ -1646,14 +1634,14 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇸🇾|叙利亚|SYR|SY
+    filter: (?i)🇸🇾|叙利亚|(?<![A-Za-z])SYR(?![A-Za-z])|(?<![A-Za-z])SY(?![A-Za-z])
     hidden: true
 - smart:
     name: 伊拉克节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇮🇶|伊拉克|IRQ|IQ
+    filter: (?i)🇮🇶|伊拉克|(?<![A-Za-z])IRQ(?![A-Za-z])|(?<![A-Za-z])IQ(?![A-Za-z])
     icon: https://iili.io/KqJxHw7.png
     hidden: true
 - smart:
@@ -1661,7 +1649,7 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇦🇫|阿富汗|AFG|AF
+    filter: (?i)🇦🇫|阿富汗|(?<![A-Za-z])AFG(?![A-Za-z])|(?<![A-Za-z])AF(?![A-Za-z])
     icon: https://iili.io/Kfpheg2.png
     hidden: true
 - smart:
@@ -1669,42 +1657,35 @@ policy_groups:
     policies:
     - 手动选择
     flatten: true
-    filter: 🇾🇪|也门|YEM|YE
+    filter: (?i)🇾🇪|也门|(?<![A-Za-z])YEM(?![A-Za-z])|(?<![A-Za-z])YE(?![A-Za-z])
     hidden: true
 - smart:
     name: 文莱节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇳|文莱|BRN|BN
-    hidden: true
-- smart:
-    name: 伯利兹节点
-    policies:
-    - 手动选择
-    flatten: true
-    filter: 🇧🇿|伯利兹|BLZ|BZ
+    filter: (?i)🇧🇳|文莱|(?<![A-Za-z])BRN(?![A-Za-z])|(?<![A-Za-z])BN(?![A-Za-z])
     hidden: true
 - smart:
     name: 玻利维亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇧🇴|玻利维亚|BOL|BO
+    filter: (?i)🇧🇴|玻利维亚|(?<![A-Za-z])BOL(?![A-Za-z])|(?<![A-Za-z])BO(?![A-Za-z])
     hidden: true
 - smart:
     name: 哥伦比亚节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇨🇴|哥伦比亚|COL|CO
+    filter: (?i)🇨🇴|哥伦比亚|(?<![A-Za-z])COL(?![A-Za-z])|(?<![A-Za-z])CO(?![A-Za-z])
     hidden: true
 - smart:
     name: 摩洛哥节点
     policies:
     - 手动选择
     flatten: true
-    filter: 🇲🇦|摩洛哥|MAR|MA
+    filter: (?i)🇲🇦|摩洛哥|(?<![A-Za-z])MAR(?![A-Za-z])|(?<![A-Za-z])MA(?![A-Za-z])
     hidden: true
 - select:
     name: TK
