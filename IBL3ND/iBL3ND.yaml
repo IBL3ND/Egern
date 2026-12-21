@@ -268,3 +268,5 @@ modules:
   enabled: true
 - url: https://raw.githubusercontent.com/weifanglbj/surge-bank-optimized/main/bank.sgmodule
   enabled: true
+default_subscription_group: 手动选择
+default_proxy_group: 手动选择

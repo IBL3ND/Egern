@@ -1861,5 +1861,5 @@ modules:
   enabled: true
 - url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/refs/heads/main/modules/script-hub.beta.surge.sgmodule
   enabled: true
-default_subscription_group: iBL3ND
-default_proxy_group: iBL3ND
+default_subscription_group: 手动选择
+default_proxy_group: 手动选择
