@@ -234,6 +234,8 @@ modules:
   enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Holiday_Countdown.yaml
   enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/FX_Rate.yaml
+  enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Egern-YouTube.yaml
   compat_arguments:
     屏蔽上传按钮: 'true'
