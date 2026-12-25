@@ -1816,6 +1816,8 @@ modules:
   enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Holiday_Countdown.yaml
   enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/FX_Rate.yaml
+  enabled: true
 - name: iTunes-系列解锁合集
   url: http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/iTunes.js/_end_/iTunes.sgmodule?type=qx-rewrite&target=surge-module&del=true&jqEnabled=true
   enabled: true
